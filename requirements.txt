@@ -1,0 +1,2 @@
+streamlit>=1.28.0
+unittest2>=1.1.0  # 可选，兼容旧Python版本
